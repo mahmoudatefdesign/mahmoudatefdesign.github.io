@@ -644,17 +644,17 @@ cx.save();cx.globalCompositeOperation='destination-out';cx.globalAlpha=a;cx.tran
 const done=()=>{try{history.scrollRestoration='auto'}catch(e){}L.remove();if(hero)hero.style.transform=hero.style.transformOrigin=hero.style.willChange='';removeEventListener('wheel',block,o);removeEventListener('touchmove',block,o);removeEventListener('keydown',keys,o)};
 requestAnimationFrame(function f(now){t0??=now;const t=(now-t0)/1000;
 /* monogram: draws, wipes through, draws again, then holds */
-P.forEach((p,i)=>{const d=i*.05,a=io(c((t-d)/.19)),b=io(c((t-d-.25)/.15)),e=io(c((t-d-.44)/.23));
-p.style.strokeDashoffset=t<d+.44?100-100*a-100*b:100-100*e;p.style.opacity=p.style.strokeDashoffset==='100'||p.style.strokeDashoffset==='-100'?0:1});
-if(!open&&t>.78&&(loaded||t>2.1))open=t;
-if(open){const u=t-open,out=1-io(c(u/.3));mk.style.opacity=tx.style.opacity=out;
- if(still){L.style.opacity=1-io(c(u/.26));if(u>.26)return done()}
- else{const k=c((u-.05)/.38),e=io(k),W=innerWidth,H=innerHeight,s0=.16,s1=Math.hypot(W,H)/2/12.5*1.4,s=s0*Math.pow(s1/s0,e);
+P.forEach((p,i)=>{const d=i*.10,a=io(c((t-d)/.36)),b=io(c((t-d-.50)/.30)),e=io(c((t-d-.90)/.46));
+p.style.strokeDashoffset=t<d+.90?100-100*a-100*b:100-100*e;p.style.opacity=p.style.strokeDashoffset==='100'||p.style.strokeDashoffset==='-100'?0:1});
+if(!open&&t>1.80&&(loaded||t>3.2))open=t;
+if(open){const u=t-open,out=1-io(c(u/.55));mk.style.opacity=tx.style.opacity=out;
+ if(still){L.style.opacity=1-io(c(u/.45));if(u>.45)return done()}
+ else{const k=c((u-.15)/.72),e=io(k),W=innerWidth,H=innerHeight,s0=.16,s1=Math.hypot(W,H)/2/12.5*1.4,s=s0*Math.pow(s1/s0,e);
   if(lite)hole(s,50+7*c(e*1.6),c(k/.12));else{win.setAttribute('opacity',c(k/.12));
   win.setAttribute('transform',`translate(${W/2} ${H/2}) scale(${s}) skewX(-12) translate(-50 ${-(50+7*c(e*1.6))})`)}
   hero??=document.querySelector('.hero-pin');if(hero&&lite)hero.style.willChange='transform';
-  if(hero){hero.style.transformOrigin='50% 45%';hero.style.transform=`scale(${1+.16*(1-io(c((u-.05)/.5)))})`}
-  if(u>.58)return done()}}
+  if(hero){hero.style.transformOrigin='50% 45%';hero.style.transform=`scale(${1+.16*(1-io(c((u-.15)/.95)))})`}
+  if(u>1.12)return done()}}
 requestAnimationFrame(f)});
 })();
 </script>
