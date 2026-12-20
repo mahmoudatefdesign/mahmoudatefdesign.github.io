@@ -1109,6 +1109,12 @@ g.clear(g.COLOR_BUFFER_BIT);g.drawArrays(g.TRIANGLES,0,V.length/2)})();
   .pj-grid .pj-card u{opacity:1;scale:1}
   .pj-grid .pj-card .pj-face{opacity:0}
 }
+/* Phones/tablets: keep the footer marquee off the portrait and clear of the socials */
+@media (max-width:800px){
+  .en-pi{padding-bottom:214px}
+  .en-pi img{height:38vh}
+  .en-pi .en-mq{bottom:calc(38vh + 16px)}
+}
 /* Phones: bigger tap areas without moving anything */
 @media (max-width:700px){
   .en-pi nav a,.en-soc a,.pj-case{position:relative}
