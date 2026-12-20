@@ -1115,6 +1115,14 @@ g.clear(g.COLOR_BUFFER_BIT);g.drawArrays(g.TRIANGLES,0,V.length/2)})();
   .en-pi img{height:38vh}
   .en-pi .en-mq{bottom:calc(38vh + 16px)}
 }
+/* Tablets: keep the footer marquee above the portrait, and the card label clear of the CASE STUDY pill */
+@media (min-width:801px) and (max-width:1100px){
+  .en-pi img{height:52vh}
+  .en-pi .en-mq{bottom:calc(52vh + 16px)}
+}
+@media (min-width:601px) and (max-width:1024px){
+  .pj-grid .pj-card u{width:100%}
+}
 /* Phones: bigger tap areas without moving anything */
 @media (max-width:700px){
   .en-pi nav a,.en-soc a,.pj-case{position:relative}
