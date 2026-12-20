@@ -999,11 +999,11 @@ requestAnimationFrame(f)})();
 <script>
 (()=>{const E=document.querySelector('.en');if(!E)return;
 /* ===== YOUR CONTACT DETAILS: fill these in ===== */
-const CONTACT={email:'matef99vela@gmail.com',whatsapp:'201128891853' /* digits with country code */,Instagram:'https://www.instagram.com/matef.22',LinkedIn:'https://www.linkedin.com/in/mahmoud-atef-7729493b5/',Behance:'https://www.behance.net/mahmoudatef10'};
+const CONTACT={email:'matef99vela@gmail.com',whatsapp:'201128891853' /* digits with country code */,Instagram:'https://www.instagram.com/matef.22',LinkedIn:'https://www.linkedin.com/in/mahmoud-atef-7729493b5/',Behance:'https://www.behance.net/mahmoudatef10',GitHub:'https://github.com/mahmoudatefdesign'};
 const q=s=>E.querySelector(s),all=s=>[...E.querySelectorAll(s)],c=v=>Math.min(1,Math.max(0,v)),ease=v=>v*v*(3-2*v),still=matchMedia('(prefers-reduced-motion:reduce)').matches;
 const note=q('.en-note');
 all('[data-c]').forEach(a=>{const k=a.dataset.c,v=CONTACT[k];if(v){a.href=k==='email'?'mailto:'+v:'https://wa.me/'+v;if(k!=='email'){a.target='_blank';a.rel='noopener'}}});
-all('.en-soc').forEach(n=>{const fav=!!n.closest('.en-fav');(fav?['Instagram','LinkedIn']:['Instagram','LinkedIn','Behance','email']).forEach((k,j)=>{const a=document.createElement('a');if(fav)a.innerHTML=`<span class="rv" style="--d:${j*.1}s"><i>${k}</i></span>`;else a.textContent=k==='email'?CONTACT.email:k;if(CONTACT[k]){a.href=k==='email'?'mailto:'+CONTACT.email:CONTACT[k];if(k!=='email'){a.target='_blank';a.rel='noopener'}}if(k==='email')a.className='en-mail';n.appendChild(a)})});
+all('.en-soc').forEach(n=>{const fav=!!n.closest('.en-fav');(fav?['Instagram','LinkedIn']:['Instagram','LinkedIn','Behance','GitHub','email']).forEach((k,j)=>{const a=document.createElement('a');if(fav)a.innerHTML=`<span class="rv" style="--d:${j*.1}s"><i>${k}</i></span>`;else a.textContent=k==='email'?CONTACT.email:k;if(CONTACT[k]){a.href=k==='email'?'mailto:'+CONTACT.email:CONTACT[k];if(k!=='email'){a.target='_blank';a.rel='noopener'}}if(k==='email')a.className='en-mail';n.appendChild(a)})});
 /* contact portrait */
 q('.en-col .a').style.backgroundImage='url("assets/contact-portrait.webp")';
 q('.en-panel img').src=document.querySelector('.portrait').src;
