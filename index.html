@@ -644,17 +644,17 @@ cx.save();cx.globalCompositeOperation='destination-out';cx.globalAlpha=a;cx.tran
 const done=()=>{try{history.scrollRestoration='auto'}catch(e){}L.remove();if(hero)hero.style.transform=hero.style.transformOrigin=hero.style.willChange='';removeEventListener('wheel',block,o);removeEventListener('touchmove',block,o);removeEventListener('keydown',keys,o)};
 requestAnimationFrame(function f(now){t0??=now;const t=(now-t0)/1000;
 /* monogram: draws, wipes through, draws again, then holds */
-P.forEach((p,i)=>{const d=i*.10,k=c((t-d)/1.30),o=100-301*io(k);
+P.forEach((p,i)=>{const d=i*.10,k=c((t-d)/1.73),o=100-301*io(k);
 p.style.strokeDashoffset=o;p.style.opacity=k<=0?0:1});
-if(!open&&t>1.80&&(loaded||t>3.2))open=t;
-if(open){const u=t-open,out=1-io(c(u/.55));mk.style.opacity=tx.style.opacity=out;
- if(still){L.style.opacity=1-io(c(u/.45));if(u>.45)return done()}
- else{const k=c((u-.15)/.72),e=io(k),W=innerWidth,H=innerHeight,s0=.16,s1=Math.hypot(W,H)/2/12.5*1.4,s=s0*Math.pow(s1/s0,e);
+if(!open&&t>2.36&&(loaded||t>4.2))open=t;
+if(open){const u=t-open,out=1-io(c(u/.73));mk.style.opacity=tx.style.opacity=out;
+ if(still){L.style.opacity=1-io(c(u/.60));if(u>.60)return done()}
+ else{const k=c((u-.20)/.96),e=io(k),W=innerWidth,H=innerHeight,s0=.16,s1=Math.hypot(W,H)/2/12.5*1.4,s=s0*Math.pow(s1/s0,e);
   if(lite)hole(s,50+7*c(e*1.6),c(k/.12));else{win.setAttribute('opacity',c(k/.12));
   win.setAttribute('transform',`translate(${W/2} ${H/2}) scale(${s}) skewX(-12) translate(-50 ${-(50+7*c(e*1.6))})`)}
   hero??=document.querySelector('.hero-pin');if(hero&&lite)hero.style.willChange='transform';
-  if(hero){hero.style.transformOrigin='50% 45%';hero.style.transform=`scale(${1+.16*(1-io(c((u-.15)/.95)))})`}
-  if(u>1.12)return done()}}
+  if(hero){hero.style.transformOrigin='50% 45%';hero.style.transform=`scale(${1+.16*(1-io(c((u-.20)/1.26)))})`}
+  if(u>1.49)return done()}}
 requestAnimationFrame(f)});
 })();
 </script>
@@ -867,7 +867,7 @@ msg.innerHTML='<b>Founder &amp; Creative Director at VELA</b><span>Websites as b
 (function f(){const r=track.getBoundingClientRect(),p=c(-r.top/(r.height-innerHeight));s+=(p-s)*(window.lenis?.3:.075);if(Math.abs(p-s)<.0004)s=p;const k=ease(c(s/.4));
 const w=c((s-.52)/.25);if(s!==ph){ph=s;
 V('--p',k);V('--mq',c((s-.1)/.25));V('--tm',c((s-.34)/.12));V('--up',(-12*ease(c((s-.55)/.45))*innerHeight/100)+'px');
-R[0].style.transform='translate3d('+(-22-s*34)+'vw,0,0)';R[1].style.transform='translate3d('+(-62+s*34)+'vw,0,0)';
+R[0].style.transform='translate3d('+(-22-s*15)+'vw,0,0)';R[1].style.transform='translate3d('+(-62+s*15)+'vw,0,0)';
 clip.setAttribute('width',2300*w);stage.style.setProperty('--dim',.35*c((s-.3)/.15)+.25*c(w*2));}
 const g=d.querySelector('#gallery').getBoundingClientRect(),lg=g.top<40&&g.bottom>40&&d.querySelector('#pin').classList.contains('light');
 const q=d.querySelector('#work').getBoundingClientRect();root.classList.toggle('on-dark',r.bottom>40?k>.15:!(lg||q.top<40&&q.bottom>40));
@@ -1035,7 +1035,7 @@ if(r.top<H&&r.bottom>0){const a=con.getBoundingClientRect(),b=col.getBoundingCli
 const bend=still?0:c(a.top/H);wave.setAttribute('d',`M0 0H1440V${60+bend*30}C1080 ${60+bend*130} 720 ${20-bend*20} 0 ${90+bend*40}Z`);
 if(!still)all('[data-p]').forEach(n=>n.style.transform=`translate3d(0,${(a.top+n.parentNode.offsetTop-H*.2)*n.dataset.p}px,0)`);
 w+=((still?1:c((H*.8-b.top)/(H*.7)))-w)*.05;col.style.setProperty('--w',w.toFixed(4));
-mx-=still?0:.7;mqs.forEach(m=>{const half=m.offsetWidth/2||1;m.style.transform=`translate3d(${(mx+b.top*.15)%half-(((mx+b.top*.15)%half)>0?half:0)}px,0,0)`});
+mx-=still?0:.35;mqs.forEach(m=>{const half=m.offsetWidth/2||1;m.style.transform=`translate3d(${(mx+b.top*.15)%half-(((mx+b.top*.15)%half)>0?half:0)}px,0,0)`});
 f+=(ease(c(W<700?(H*.3-v.top)/(H*.6):(H*.25-v.top)/(H*.9)))-f)*k;if(still)f=1;
 const cw=fan.offsetWidth,ch=fan.offsetHeight,sm=W<700,gap=cw*.68;cards.forEach((d,i)=>{const o=i-2,h=hov<0?0:i===hov?0:Math.sign(i-hov),m=cur[i];
 const to=sm?[(i<4?(i%2?1:-1)*(cw/2+5):0)*f,(Math.floor(i/2)-1)*(ch+10)*f,0,1]:[o*gap*f+h*gap*.5,o*o*12*f-(i===hov?26:0),o*6*f,i===hov?1.06:1];to.forEach((x,n)=>m[n]+=(x-m[n])*(still?1:.1));
