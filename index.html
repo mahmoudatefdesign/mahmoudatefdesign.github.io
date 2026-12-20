@@ -803,13 +803,13 @@ ITEMS.forEach(([x,y,w,ar,cap,mode,sp,hue,bar])=>{
   f.innerHTML=`${bar?'<span class="bar rv"><i style="display:block;height:100%"></i></span>':''}${cap?'<span class="cap rv"><i>'+cap+'</i></span>':''}<div class="ph" style="background-image:${bg}"></div>`;
   track.appendChild(f);els.push([f,sp]);
 });
-QUOTES.forEach(q=>{ if(innerWidth<700){q.x*=2;q.w*=2}
+QUOTES.forEach(q=>{ if(innerWidth<700){q.x*=2;q.w*=2;if(q.y===88)q.y=80}
   const f=document.createElement('div');f.className='item';
   f.style.cssText=`left:${q.x}vw;top:${q.y}vh;width:${q.w}vw;${q.cls?'--q:#1d2016':''}`;
   f.innerHTML=`<p class="quote"><span class="rv"><i>${q.html}</i></span></p><svg class="sig rv-sig" viewBox="0 0 60 26" aria-hidden="true"><path d="M3 20C10 6 16 2 18 8s-8 14-3 14 10-12 14-12-2 10 3 10 8-8 12-8 3 6 9 2"/></svg>`;
   track.appendChild(f);els.push([f,.05]);
 });
-(function(){const mob=innerWidth<700,a=document.createElement('a');a.className='item gcta';a.href='case-studies/vela.html';a.setAttribute('aria-label','See the VELA case study');a.style.cssText=`left:${mob?508:254}vw;top:39vh;width:${mob?80:40}vw;--ar:0.625`;a.innerHTML='<span class="cap rv"><i>06 \u2014 VELA \u00b7 Case study</i></span><div class="ph"><span><b>See the VELA<br>case study</b><em>Read the full build \u2197</em></span></div>';track.appendChild(a);els.push([a,0.012]);})();$('#tot').textContent=ITEMS.length;
+(function(){const mob=innerWidth<700,a=document.createElement('a');a.className='item gcta';a.href='case-studies/vela.html';a.setAttribute('aria-label','See the VELA case study');a.style.cssText=`left:${mob?508:254}vw;top:39vh;width:${mob?80:40}vw;--ar:0.625`;a.innerHTML='<span class="cap rv"><i>06 \u2014 VELA \u00b7 Case study</i></span><div class="ph"><span><b>See the VELA<br>case study</b><em>Read the full build \u2197</em></span></div>';track.appendChild(a);els.push([a,0.012]);})();$('#tot').textContent=ITEMS.length+1;
 
 /* ---------- reveals ---------- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{
@@ -847,7 +847,7 @@ function frame(){
   track.style.transform=`translate3d(${-ps*end}px,0,0)`;
   els.forEach(([el,sp])=>{el.style.transform=`translate3d(${(ps-.5)*sp*vw*-6}px,0,0)`});
   if(Math.abs(ps-(frame.last??-1))>.0002){theme(ps);frame.last=ps}
-  cnt.textContent=clamp(Math.floor(ps*ITEMS.length)+1,1,ITEMS.length);
+  cnt.textContent=clamp(Math.floor(ps*(ITEMS.length+1))+1,1,ITEMS.length+1);
   requestAnimationFrame(frame);
 }
 frame();
