@@ -308,7 +308,7 @@ body{font-family:'Archivo',sans-serif;color:var(--ivory);overflow-x:hidden}
 /* #work animations always run (no reduced-motion override) */
 </style><style>.off *,.off *::after{animation-play-state:paused!important}.blob{filter:none!important;background:radial-gradient(closest-side,rgba(255,255,255,.06),transparent)!important}</style><style>.statement.reading{height:280vh;min-height:0;padding:0;overflow:clip;display:block}
 .reading .read{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:8vh 4vw 0}
-.reading h2{font-size:clamp(30px,min(5.6vw,10.5vh),88px)!important;will-change:transform}.reading .w{display:inline-block;will-change:transform,opacity}</style><style>.gallery .gcta{display:block;text-decoration:none;color:inherit}.gallery .gcta .ph{background:#1d2016;display:flex;align-items:center;justify-content:center;padding:clamp(16px,2vw,32px);text-align:left}.gallery .gcta b{display:block;font:900 clamp(20px,2.2vw,40px)/.95 Archivo,sans-serif;font-stretch:82%;text-transform:uppercase;letter-spacing:-.01em;color:#cfff1a}.gallery .gcta em{display:block;margin-top:14px;font:700 10px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;font-style:normal;color:#e9e8dc}.gallery .gcta:hover b,.gallery .gcta:focus-visible b{color:#fff}.gallery .gcta:focus-visible{outline:2px solid #cfff1a;outline-offset:4px}.gallery{height:500vh}.track{width:300vw}@media(max-width:700px){.track{width:600vw}}</style><style>/* ---------- PROJECTS ---------- */
+.reading h2{font-size:clamp(30px,min(5.6vw,10.5vh),88px)!important;will-change:transform}.reading .w{display:inline-block;will-change:transform,opacity}</style><style>.gallery .gcta{display:block;text-decoration:none;color:inherit}.gallery .gcta .ph{background:#1d2016;display:flex;align-items:center;justify-content:center;padding:clamp(16px,2vw,32px);text-align:left}.gallery .gcta b{display:block;font:900 clamp(20px,2.2vw,40px)/.95 Archivo,sans-serif;font-stretch:82%;text-transform:uppercase;letter-spacing:-.01em;color:#cfff1a}.gallery .gcta em{display:block;margin-top:14px;font:700 10px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;font-style:normal;color:#e9e8dc}.gallery .gcta:hover b,.gallery .gcta:focus-visible b{color:#fff}.gallery .gcta:focus-visible{outline:2px solid #cfff1a;outline-offset:4px}.gallery{height:500vh}.track{width:300vw}@media(max-width:700px){.track{width:656vw}}</style><style>/* ---------- PROJECTS ---------- */
 .pj{position:relative;background:#f4f4ec;color:#1d2016;overflow:clip}
 .pj canvas{position:absolute;inset:0;width:100%;height:100%;pointer-events:none}
 .pj-split{position:sticky;top:0;height:100vh;overflow:hidden;display:grid;place-items:center}
@@ -747,7 +747,7 @@ const IMAGES = ["assets/gallery-1.webp","assets/gallery-2.webp","assets/gallery-
 
 /* x(vw), y(vh), w(vw), aspect(h/w), caption, mode c=colour g=grey, parallax speed, hue, accent bar */
 const ITEMS = [[6,36,40,0.625,'01 — VELA · The hero','c',0.02,40,0],[56,11,40,0.625,'02 — VELA · Our vision','c',0.015,40,0],[106,47,40,0.625,'03 — VELA · Gravity','c',-0.01,40,0],[156,9,40,0.625,'04 — VELA · Selected work','c',0.015,40,0],[206,39,40,0.625,'05 — VELA · The footer','c',0.012,40,0]];
-if(innerWidth<700)ITEMS.forEach(i=>{i[0]*=2;i[2]*=2});
+if(innerWidth<700){const MY=[30,22,38,24,34],MX=[12,122,232,342,452];ITEMS.forEach((i,k)=>{i[0]=MX[k];i[1]=MY[k];i[2]=88});}
 const QUOTES = [
   {x:20,y:14,w:18,cls:'', html:'How a site looks <b>matters</b>. How it works for the business <b>matters more</b>.'},
   {x:150,y:88,w:22,cls:'dk', html:'From day one I’ve built sites that earn their place, <b>every</b> pixel working to grow the brand.'}
@@ -803,13 +803,13 @@ ITEMS.forEach(([x,y,w,ar,cap,mode,sp,hue,bar])=>{
   f.innerHTML=`${bar?'<span class="bar rv"><i style="display:block;height:100%"></i></span>':''}${cap?'<span class="cap rv"><i>'+cap+'</i></span>':''}<div class="ph" style="background-image:${bg}"></div>`;
   track.appendChild(f);els.push([f,sp]);
 });
-QUOTES.forEach(q=>{ if(innerWidth<700){q.x*=2;q.w*=2;if(q.y===88)q.y=80}
+QUOTES.forEach((q,qi)=>{ if(innerWidth<700){q.w*=2; if(qi===0){q.x=40;q.y=12}else{q.x=356;q.y=58}}
   const f=document.createElement('div');f.className='item';
   f.style.cssText=`left:${q.x}vw;top:${q.y}vh;width:${q.w}vw;${q.cls?'--q:#1d2016':''}`;
   f.innerHTML=`<p class="quote"><span class="rv"><i>${q.html}</i></span></p><svg class="sig rv-sig" viewBox="0 0 60 26" aria-hidden="true"><path d="M3 20C10 6 16 2 18 8s-8 14-3 14 10-12 14-12-2 10 3 10 8-8 12-8 3 6 9 2"/></svg>`;
   track.appendChild(f);els.push([f,.05]);
 });
-(function(){const mob=innerWidth<700,a=document.createElement('a');a.className='item gcta';a.href='case-studies/vela.html';a.setAttribute('aria-label','See the VELA case study');a.style.cssText=`left:${mob?508:254}vw;top:39vh;width:${mob?80:40}vw;--ar:0.625`;a.innerHTML='<span class="cap rv"><i>06 \u2014 VELA \u00b7 Case study</i></span><div class="ph"><span><b>See the VELA<br>case study</b><em>Read the full build \u2197</em></span></div>';track.appendChild(a);els.push([a,0.012]);})();$('#tot').textContent=ITEMS.length+1;
+(function(){const mob=innerWidth<700,a=document.createElement('a');a.className='item gcta';a.href='case-studies/vela.html';a.setAttribute('aria-label','See the VELA case study');a.style.cssText=`left:${mob?562:254}vw;top:39vh;width:${mob?88:40}vw;--ar:0.625`;a.innerHTML='<span class="cap rv"><i>06 \u2014 VELA \u00b7 Case study</i></span><div class="ph"><span><b>See the VELA<br>case study</b><em>Read the full build \u2197</em></span></div>';track.appendChild(a);els.push([a,0.012]);})();$('#tot').textContent=ITEMS.length+1;
 
 /* ---------- reveals ---------- */
 const io=new IntersectionObserver(es=>es.forEach(e=>{
