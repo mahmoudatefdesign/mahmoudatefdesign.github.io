@@ -1016,7 +1016,7 @@ const LOGOS=['Brand identity','Web design and development','UI and UX','Motion a
 const words=LOGOS.map((w,i)=>/^(data:|https?:)/.test(w)?`<span class="lg"><img src="${w}" alt="" loading="lazy" decoding="async"></span>`:`<span class="lg l${i%7}">${w}</span>`).join('');
 const mqs=all('.en-mq>div');mqs.forEach(m=>m.innerHTML=words+words);
 /* favourites: photo, name, website ('' = no button) */
-const SH=window.pjShots,FAV=[[SH[3],'Nexus','https://mahmoudatefdesign.github.io/nexus/'],[SH[2],'Costi Cost','https://mahmoudatefdesign.github.io/costi-cost/'],['assets/fav-vela.webp','Vela','https://vela-studio3.framer.website/'],[SH[5],'Ranty','https://ranty8.framer.website/'],[SH[1],'Awanista','https://awanista-kitchen.github.io/']];
+const SH=window.pjShots,FAV=[[SH[0],'Awanista','https://awanista-kitchen.github.io/'],[SH[1],'Vela','https://vela-studio3.framer.website/'],[SH[2],'Costi Cost','https://mahmoudatefdesign.github.io/costi-cost/'],[SH[3],'Nexus','https://mahmoudatefdesign.github.io/nexus/'],[SH[5],'Ranty','https://ranty8.framer.website/']];
 const fan=q('.en-fan'),cards=[0,1,2,3,4].map(i=>{const d=document.createElement('div');d.className='en-card';d.tabIndex=0;d.setAttribute('role','button');d.setAttribute('aria-label','Open project '+(i+1));
 d.innerHTML='<u></u>';d.firstChild.style.backgroundImage=`url("${FAV[i][0]}")`;d.dataset.shot=i;d.dataset.name=FAV[i][1];d.dataset.link=FAV[i][2];d.setAttribute('aria-label','Open '+FAV[i][1]);d.style.zIndex=10-Math.abs(i-2);
 d.onclick=()=>{if(!(history.state&&history.state.pj))history.pushState({pj:1},'');window.pjOpen(d,i)};d.onkeydown=e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();d.click()}};
