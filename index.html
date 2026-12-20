@@ -1101,11 +1101,9 @@ g.clear(g.COLOR_BUFFER_BIT);g.drawArrays(g.TRIANGLES,0,V.length/2)})();
   .pj-grid .pj-card u{opacity:1;scale:1}
   .pj-grid .pj-card .pj-face{opacity:0}
 }
-/* Phones/tablets: keep the footer marquee off the portrait and clear of the socials */
+/* Phones: FOLLOW ON keeps just Instagram + LinkedIn, like the approved 10:28 footer */
 @media (max-width:800px){
-  .en-pi{padding-bottom:214px}
-  .en-pi img{height:38vh}
-  .en-pi .en-mq{bottom:calc(38vh + 16px)}
+  .en-pi nav.r a:nth-child(n+3){display:none}
 }
 /* Tablets: keep the footer marquee above the portrait, and the card label clear of the CASE STUDY pill */
 @media (min-width:801px) and (max-width:1100px){
