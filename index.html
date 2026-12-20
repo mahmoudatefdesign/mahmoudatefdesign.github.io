@@ -1103,4 +1103,16 @@ g.uniform1f(U('p'),s);g.uniform1f(U('bend'),1);g.uniform1f(U('m'),m);
 g.clear(g.COLOR_BUFFER_BIT);g.drawArrays(g.TRIANGLES,0,V.length/2)})();
 })();
 </script>
+<style>
+/* Touch devices: show each project's real screenshot instead of the placeholder graphic */
+@media (hover:none){
+  .pj-grid .pj-card u{opacity:1;scale:1}
+  .pj-grid .pj-card .pj-face{opacity:0}
+}
+/* Phones: bigger tap areas without moving anything */
+@media (max-width:700px){
+  .en-pi nav a,.en-soc a,.pj-case{position:relative}
+  .en-pi nav a::before,.en-soc a::before,.pj-case::before{content:"";position:absolute;left:-8px;right:-8px;top:-12px;bottom:-12px}
+}
+</style>
 </body></html>
