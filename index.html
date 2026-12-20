@@ -644,8 +644,8 @@ cx.save();cx.globalCompositeOperation='destination-out';cx.globalAlpha=a;cx.tran
 const done=()=>{try{history.scrollRestoration='auto'}catch(e){}L.remove();if(hero)hero.style.transform=hero.style.transformOrigin=hero.style.willChange='';removeEventListener('wheel',block,o);removeEventListener('touchmove',block,o);removeEventListener('keydown',keys,o)};
 requestAnimationFrame(function f(now){t0??=now;const t=(now-t0)/1000;
 /* monogram: draws, wipes through, draws again, then holds */
-P.forEach((p,i)=>{const d=i*.10,a=io(c((t-d)/.36)),b=io(c((t-d-.50)/.30)),e=io(c((t-d-.90)/.46));
-p.style.strokeDashoffset=t<d+.90?100-100*a-100*b:100-100*e;p.style.opacity=p.style.strokeDashoffset==='100'||p.style.strokeDashoffset==='-100'?0:1});
+P.forEach((p,i)=>{const d=i*.10,k=c((t-d)/1.30),o=100-301*io(k);
+p.style.strokeDashoffset=o;p.style.opacity=k<=0?0:1});
 if(!open&&t>1.80&&(loaded||t>3.2))open=t;
 if(open){const u=t-open,out=1-io(c(u/.55));mk.style.opacity=tx.style.opacity=out;
  if(still){L.style.opacity=1-io(c(u/.45));if(u>.45)return done()}
