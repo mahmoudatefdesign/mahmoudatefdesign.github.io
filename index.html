@@ -1001,7 +1001,7 @@ all('[data-c]').forEach(a=>{const k=a.dataset.c,v=CONTACT[k];if(v){a.href=k==='e
 all('.en-soc').forEach(n=>{const fav=!!n.closest('.en-fav');(fav?['Instagram','LinkedIn']:['Instagram','LinkedIn','Behance','GitHub','email']).forEach((k,j)=>{const a=document.createElement('a');if(fav)a.innerHTML=`<span class="rv" style="--d:${j*.1}s"><i>${k}</i></span>`;else a.textContent=k==='email'?CONTACT.email:k;if(CONTACT[k]){a.href=k==='email'?'mailto:'+CONTACT.email:CONTACT[k];if(k!=='email'){a.target='_blank';a.rel='noopener'}}if(k==='email')a.className='en-mail';n.appendChild(a)})});
 /* contact portrait */
 q('.en-col .a').style.backgroundImage='url("assets/contact-portrait.webp")';
-q('.en-panel img').src='assets/portrait-panel.webp';
+q('.en-panel img').src=matchMedia('(max-width:800px)').matches?document.querySelector('.portrait').src:'assets/portrait-panel.webp';
 /* Partner / client logos. Replace these words with image URLs (https: or data:) to show real logos. */
 const LOGOS=['Brand identity','Web design and development','UI and UX','Motion and 3D','Research and positioning'];
 const words=LOGOS.map((w,i)=>/^(data:|https?:)/.test(w)?`<span class="lg"><img src="${w}" alt="" loading="lazy" decoding="async"></span>`:`<span class="lg l${i%7}">${w}</span>`).join('');
@@ -1101,9 +1101,11 @@ g.clear(g.COLOR_BUFFER_BIT);g.drawArrays(g.TRIANGLES,0,V.length/2)})();
   .pj-grid .pj-card u{opacity:1;scale:1}
   .pj-grid .pj-card .pj-face{opacity:0}
 }
-/* Phones: FOLLOW ON keeps just Instagram + LinkedIn, like the approved 10:28 footer */
+/* Phones: FOLLOW ON keeps just Instagram + LinkedIn, and the portrait keeps its 12:49 scale */
 @media (max-width:800px){
   .en-pi nav.r a:nth-child(n+3){display:none}
+  .en-pi img{height:38vh}
+  .en-pi .en-mq .l2{border-radius:50%;padding:8px 18px}
 }
 /* Tablets: keep the footer marquee above the portrait, and the card label clear of the CASE STUDY pill */
 @media (min-width:801px) and (max-width:1100px){
