@@ -800,4 +800,9 @@ body:has(#ld) .hero-pin *{animation-play-state:paused!important}
  } else { els.forEach(function(e){e.classList.add('in')}) }
 })();
 </script>
+<script>/* footer marquee: same direction, speed and wrap as the home page */
+(function(){var still=matchMedia('(prefers-reduced-motion:reduce)').matches,mq=[].slice.call(document.querySelectorAll('.en-mq>div'));if(!mq.length)return;var mx=0;
+(function f(){var b=mq[0].parentNode.getBoundingClientRect();if(b.top<innerHeight&&b.bottom>0)mx-=still?0:.35;
+for(var i=0;i<mq.length;i++){var m=mq[i],r=m.parentNode.getBoundingClientRect(),half=m.offsetWidth/2||1,o=(mx+r.top*.15)%half;m.style.transform='translate3d('+(o-(o>0?half:0))+'px,0,0)'}
+requestAnimationFrame(f)})()})();</script>
 </body></html>
