@@ -679,17 +679,12 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .mq-shift{animation:mq 22s linear infinite!important}
 .mq-serif .mq-shift{animation-name:mq3!important}
 .mq-sans .mq-shift{animation-direction:reverse!important}
-/* 2. On/Off Screen: stack the two columns, keep the portraits clear of the words */
-.pj-split{height:100vh;display:block;padding:15vh 0 0}
-.pj-duo{flex-direction:column;align-items:stretch;gap:4vh;width:100%;padding:0 7vw}
-.pj-col,.pj-col+.pj-col{width:100%;align-items:flex-start;text-align:left}
-.pj-col h2{font-size:clamp(30px,9vw,46px)}
-.pj-col p{margin:10px 0 14px;font-size:12px;max-width:40ch}
-.pj-col i{width:34px;height:34px}
-.pj-script{font-size:clamp(30px,8.6vw,44px);inset:-.1em 6vw auto auto}
-.pj-side{width:46vw;height:21vh}
-.pj-side.l{left:0;top:auto;bottom:3vh}
-.pj-side.r{right:0;top:auto;bottom:3vh}
+/* 2. On/Off Screen: keep the mirrored two-column composition, clear the collisions */
+.pj-side{height:19vh}
+.pj-side.l{top:7vh;bottom:auto}
+.pj-side.r{top:auto;bottom:3vh}
+.pj-script{font-size:clamp(26px,7.4vw,40px);inset:-.5em auto auto .12em}
+.pj-col h2{font-size:clamp(28px,8vw,42px)}
 /* 3. hero ghost word stays inside the frame */
 .brand-word{font-size:11.2vw}
 }
