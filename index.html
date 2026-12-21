@@ -64,6 +64,8 @@ body{font-family:'Archivo',sans-serif;color:var(--ivory);overflow-x:hidden}
 .statement h1{position:relative;z-index:1;margin:0 0 clamp(18px,3vh,34px);padding:0 5vw;text-align:center;text-transform:uppercase;font-family:'Archivo',sans-serif;font-weight:800;font-stretch:100%;font-size:clamp(11px,1.15vw,15px);line-height:1.5;letter-spacing:.26em;color:var(--lime)}
 .statement .ln{display:block;white-space:nowrap}
 .statement .ln .rv{vertical-align:top}
+.stmt-add{position:relative;z-index:2;background:var(--dark);padding:5vh 6vw 16vh;text-align:center}
+.stmt-add p{max-width:60ch;margin:0 auto;font:500 clamp(15px,1.15vw,18px)/1.55 Archivo,sans-serif;letter-spacing:.01em;color:#c9cbbd}
 .serif{font-family:'Playfair Display',serif;font-weight:500;color:var(--lime);letter-spacing:-.02em;font-stretch:100%}
 
 /* ---------- SECTION 3: horizontal gallery ---------- */
@@ -362,6 +364,7 @@ body{font-family:'Archivo',sans-serif;color:var(--ivory);overflow-x:hidden}
 .pj-card u{position:absolute;inset:0;background-size:cover;background-position:center;opacity:0;scale:1.18;transition:opacity .7s,scale 1.1s cubic-bezier(.16,1,.3,1)}
 .pj-card small{position:absolute;right:0;bottom:0;padding:9px 14px 8px 30px;font-size:11px;font-weight:700;background:#1b1d17;clip-path:polygon(18px 0,100% 0,100% 100%,0 100%)}
 .pj-card small b{color:#cfff1a;margin-left:8px}
+.pj-cap{position:absolute;left:0;right:0;top:100%;margin-top:12px;pointer-events:none;font:700 11px/1.35 Archivo,sans-serif;letter-spacing:.01em;color:#a9aa9c}
 .pj-card.on{border-color:#cfff1a}.pj-card.on u{opacity:1;scale:1}.pj-card.on.imgready svg{opacity:0;scale:.85}
 .pj-fame footer{position:relative;text-align:center;padding:6vh 20px 18vh;font:500 clamp(22px,2.6vw,42px)/1.25 'Playfair Display',serif}
 .pj-fame footer a{display:inline-block;margin-top:28px;padding:14px 22px;border-radius:7px;background:#cfff1a;color:#111210;font:800 12px Archivo,sans-serif;text-decoration:none;transition:translate .4s,box-shadow .4s}
@@ -373,7 +376,8 @@ body{font-family:'Archivo',sans-serif;color:var(--ivory);overflow-x:hidden}
 .pj-card.imgready .pj-ph{display:none}
 .pj-tag{position:absolute;left:-22.5%;top:13.72%;z-index:5;padding:9px 15px 8px 11px;font:700 10px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#111210;background:#cfff1a;clip-path:polygon(0 0,100% 0,100% 100%,17px 100%);pointer-events:none}
 .pj-tag.is-concept{background:#1b1d17;color:#e9e8dc;box-shadow:inset 0 0 0 1px #e9e8dc2e}
-@media(max-width:760px){.pj-tag{padding:7px 11px 6px 8px;font-size:9px;letter-spacing:.16em}}
+@media(max-width:760px){.pj-tag{padding:7px 11px 6px 8px;font-size:9px;letter-spacing:.16em}
+.pj-cap{font-size:10px;margin-top:9px;line-height:1.3}}
 .pj-card{cursor:pointer}
 html.pj-lock{overflow:visible!important}
 #pj-fame,#work,#projects{scroll-margin-top:96px}
@@ -769,6 +773,8 @@ requestAnimationFrame(f)});
   </h2>
 </section>
 
+<div class="stmt-add"><p>One person does the strategy, the design, the code and the numbers.</p></div>
+
 <section class="gallery" id="gallery">
   <div class="pin" id="pin">
     <svg class="contours" viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true"></svg>
@@ -789,7 +795,7 @@ requestAnimationFrame(f)});
 </div>
 <div class="pj-fame" id="pj-fame">
 <div class="pj-bg"><canvas data-c="207,255,26"></canvas></div>
-<header><h2>Projects<span>Selected work</span></h2><p>Client projects, my studio site, and self-led concepts. Open a piece to see it up close.</p></header>
+<header><h2>Projects<span>Selected work</span></h2><p>Each project here proves something different. Open a piece to see it up close.</p></header>
 <div class="pj-grid"></div>
 <footer><p><span class="rv"><i>See what I can build</i></span><br><span class="rv" style="--d:.15s"><i>for your brand next</i></span></p><a href="#contact">Start a project ↗</a></footer>
 </div>
@@ -1001,7 +1007,7 @@ S.querySelectorAll('.pj-col').forEach(a=>{a.onmouseenter=()=>split.dataset.h=a.d
 /* x %, y vw, width % : desktop, then phone */
 const POS=[[6,0,22,18,0,64],[39,6,22,18,92,64],[72,2,22,18,184,64],[6,38,22,18,276,64],[39,44,22,18,368,64],[72,40,22,18,460,64]],cols=[];
 /* hall of fame: screenshot + name, in card order */
-const NAMES=['Awanista','Vela','Costi Cost','Nexus','Timo Sport','Ranty'],LINKS=['https://awanista-kitchen.github.io/','https://vela-studio3.framer.website/','https://mahmoudatefdesign.github.io/costi-cost/','https://mahmoudatefdesign.github.io/nexus/','https://vela18.github.io/Timosport/','https://ranty8.framer.website/'],SHOTS=["assets/shot-5.webp","assets/fav-vela.webp","assets/shot-2c.webp","assets/shot-1.webp","assets/shot-3.webp","assets/shot-6.webp"];
+const NAMES=['Awanista','Vela','Costi Cost','Nexus','Timo Sport','Ranty'];const CAPS={'Awanista':'Proves I can build a business','Vela':'Proves I can direct art and motion','Costi Cost':'Proves I understand the numbers','Nexus':'Shows how I think about a product','Timo Sport':'Shows I can set a different tone','Ranty':'Shows I can make it feel simple'},LINKS=['https://awanista-kitchen.github.io/','https://vela-studio3.framer.website/','https://mahmoudatefdesign.github.io/costi-cost/','https://mahmoudatefdesign.github.io/nexus/','https://vela18.github.io/Timosport/','https://ranty8.framer.website/'],SHOTS=["assets/shot-5.webp","assets/fav-vela.webp","assets/shot-2c.webp","assets/shot-1.webp","assets/shot-3.webp","assets/shot-6.webp"];
 window.pjShots=SHOTS;const YEAR={"Vela": "2025", "Nexus": "2025", "Costi Cost": "2025", "Timo Sport": "", "Awanista": "2026", "Ranty": "2025"};const cards=[],hue=[72,210,28,300,165,48];
 for(let i=0;i<NAMES.length;i++){const e=document.createElement('div');e.className='pj-card';e.dataset.shot=i;
 const h=hue[i];e.innerHTML=`<div class="pj-face"><svg viewBox="0 0 200 180" aria-hidden="true"><rect x="4" y="14" width="192" height="152" rx="14" fill="hsl(${h} 70% 50%)"/><path d="M4 ${60+i*4}C60 20 80 150 196 ${70+i*3}M4 ${110-i*2}C70 70 110 190 196 ${125-i*2}M30 166C50 90 150 130 140 14" fill="none" stroke="#111210" stroke-width="13"/><path d="M4 40h192" stroke="#111210" stroke-width="3"/><g fill="#111210"><circle cx="20" cy="27" r="4"/><circle cx="34" cy="27" r="4"/></g></svg><span class="pj-go" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M7 17 17 7M8.500 7H17v8.500"/></svg></span><small>${NAMES[i]}<b>${YEAR[NAMES[i]]||''}</b></small></div><u aria-hidden="true"><span>${NAMES[i]}<b>${YEAR[NAMES[i]]||''}</b></span></u>`;
@@ -1010,9 +1016,9 @@ e.onmouseenter=()=>e.classList.add('on');e.onmouseleave=()=>e.classList.remove('
 const it=document.createElement('div');it.className='pj-it';['x','y','w','mx','my','mw'].forEach((n,k)=>it.style.setProperty('--'+n,POS[i][k]));
 e.tabIndex=0;e.setAttribute('role','button');e.dataset.name=NAMES[i];e.dataset.link=LINKS[i];
 const LIVE={Awanista:1,Vela:1,'Costi Cost':1};const tg=document.createElement('span');tg.className='pj-tag'+(LIVE[NAMES[i]]?'':' is-concept');tg.textContent=LIVE[NAMES[i]]?'Live':'Concept';e.appendChild(tg);var ph=document.createElement('span');ph.className='pj-ph';ph.textContent=NAMES[i];e.appendChild(ph);
-const srk=document.createElement("span");srk.className="sr-only";srk.textContent=" \u2014 open project details";e.appendChild(srk);
+const srk=document.createElement("span");srk.className="sr-only";srk.textContent=" \u2014 open project details";e.appendChild(srk);const cap=document.createElement("span");cap.className="pj-cap";cap.textContent=CAPS[NAMES[i]]||"";
 let csLink=null;const CSMAP={"Vela": "case-studies/vela.html", "Awanista": "case-studies/awanista.html", "Costi Cost": "case-studies/costi-cost.html", "Nexus": "case-studies/nexus.html", "Timo Sport": "case-studies/timo-sport.html", "Ranty": "case-studies/ranty.html"};if(CSMAP[NAMES[i]]){const cs=document.createElement("a");cs.className="pj-case";cs.href=CSMAP[NAMES[i]];cs.innerHTML='Case study <span aria-hidden="true">\u2197</span>';cs.setAttribute("aria-label","Read the "+NAMES[i]+" case study");cs.onclick=ev=>ev.stopPropagation();e.dataset.case=CSMAP[NAMES[i]]||"";csLink=cs}e.onclick=()=>{if(!(history.state&&history.state.pj))history.pushState({pj:1},'');open(e,i)};e.onkeydown=k=>{if(k.key==='Enter'||k.key===' '){k.preventDefault();open(e,i)}};
-it.appendChild(e);if(csLink){it.appendChild(csLink);csLink.onmouseenter=()=>e.classList.add('on');csLink.onmouseleave=()=>e.classList.remove('on')}$('.pj-grid').appendChild(it);cols.push(it);cards.push(e)}
+it.appendChild(e);it.appendChild(cap);if(csLink){it.appendChild(csLink);csLink.onmouseenter=()=>e.classList.add('on');csLink.onmouseleave=()=>e.classList.remove('on')}$('.pj-grid').appendChild(it);cols.push(it);cards.push(e)}
 /* arrow disc leans gently towards the cursor */
 addEventListener('pointermove',ev=>{if(ev.pointerType!=='mouse')return;cards.forEach(k=>{const g=k.querySelector('.pj-go'),r=k.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)return;
 const dx=ev.clientX-r.left-r.width/2,dy=ev.clientY-r.top-r.height/2,f=Math.min(1,160/(Math.hypot(dx,dy)||1))*.12;g.style.transform=`translate(${dx*f}px,${dy*f}px)`})},{passive:true});
