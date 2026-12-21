@@ -675,11 +675,10 @@ body:has(#ld) .hero-pin *{animation-play-state:paused!important}
 <style id="mobile-fix">/* ---------- mobile layout fixes: small screens only, desktop untouched ---------- */
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 @media(max-width:700px){
-/* 1. hero marquee: read as complete words, never clipped at the edges */
-.marquee{justify-content:flex-end;padding-bottom:11vh}
-.mq-shift{transform:none!important;width:100%;justify-content:center}
-.mq-track{font-size:5.2vw;white-space:normal;text-align:center;padding:0 6vw;line-height:1.16}
-.mq-track+.mq-track{display:none}
+/* 1. hero marquee: the original sliding rows, running continuously */
+.mq-shift{animation:mq 22s linear infinite!important}
+.mq-serif .mq-shift{animation-name:mq3!important}
+.mq-sans .mq-shift{animation-direction:reverse!important}
 /* 2. On/Off Screen: stack the two columns, keep the portraits clear of the words */
 .pj-split{height:100vh;display:block;padding:15vh 0 0}
 .pj-duo{flex-direction:column;align-items:stretch;gap:4vh;width:100%;padding:0 7vw}
