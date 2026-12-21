@@ -642,7 +642,37 @@ body:has(#ld) .hero-pin *{animation-play-state:paused!important}
 <style>.pj-card .pj-case{position:absolute;left:14px;bottom:14px;z-index:4;display:inline-flex;align-items:center;gap:7px;padding:8px 12px;border-radius:100px;background:#cfff1a;color:#1d2016;font:700 10px/1 Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;text-decoration:none;pointer-events:auto;transition:transform .3s,background .3s}.pj-card .pj-case:hover{transform:translateY(-2px);background:#f4f4ec}@media(max-width:700px){.pj-card .pj-case{left:9px;bottom:9px;padding:6px 9px;font-size:9px;letter-spacing:.1em}}.en-card .en-case{position:absolute;left:10px;bottom:10px;z-index:5;display:inline-flex;align-items:center;gap:5px;padding:5px 9px;border-radius:100px;background:#cfff1a;color:#1d2016;font:700 9px/1 Archivo,sans-serif;letter-spacing:.1em;text-transform:uppercase;text-decoration:none;pointer-events:auto;opacity:.94;transition:opacity .3s}.en-card .en-case:hover{opacity:1}@media(max-width:700px){.en-card .en-case{left:7px;bottom:7px;padding:4px 7px;font-size:8px;letter-spacing:.06em}}</style><script type="application/ld+json">
 {"@context":"https://schema.org","@type":"Person","name":"Mahmoud Atef","jobTitle":"Web Designer & Brand Identity, Cairo","description":"Web design and brand identity in Cairo.","url":"https://mahmoudatefdesign.github.io/","image":"https://mahmoudatefdesign.github.io/assets/og-image.jpg","address":{"@type":"PostalAddress","addressLocality":"Cairo","addressCountry":"EG"},"worksFor":{"@type":"Organization","name":"VELA"},"sameAs":["https://www.linkedin.com/in/mahmoud-atef-7729493b5/","https://www.behance.net/mahmoudatef10","https://www.instagram.com/matef.22"]}
 </script>
-</head><body>
+<style id="press">
+.press{position:relative;background:#f4f4ec;color:#1d2016;padding:8vh 6vw 6vh}
+.press-lb{display:block;margin:0 0 2.4vh;font:800 11px 'Archivo',sans-serif;letter-spacing:.2em;text-transform:uppercase;opacity:.55}
+.press-list{border-top:1px solid rgba(29,32,22,.20)}
+.press-row{position:relative;display:grid;grid-template-columns:190px 1fr 34px;align-items:center;gap:4vw;
+  padding:24px 2px;border-bottom:1px solid rgba(29,32,22,.20);color:inherit;text-decoration:none;
+  transition:translate .4s cubic-bezier(.2,.7,.2,1),background-color .4s}
+.press-row::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:#cfff1a;
+  transform:scaleX(0);transform-origin:0 50%;transition:transform .55s cubic-bezier(.2,.7,.2,1)}
+.pr-meta i{font:800 11px 'Archivo',sans-serif;letter-spacing:.14em;text-transform:uppercase;font-style:normal;opacity:.72;display:block}
+.pr-h i{font-style:normal;font-weight:600;font-size:clamp(15px,1.55vw,21px);line-height:1.28;display:block;max-width:44ch;
+  transition:translate .4s cubic-bezier(.2,.7,.2,1)}
+.pr-go{display:grid;place-items:center;width:34px;height:34px;border-radius:6px;background:#cfff1a;color:#1d2016;justify-self:end;
+  transition:background-color .4s,color .4s,translate .45s cubic-bezier(.2,.7,.2,1),box-shadow .45s}
+.pr-go svg{width:16px;height:16px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+.press-row:hover,.press-row:focus-visible{translate:0 -3px;background:rgba(207,255,26,.08);outline:none}
+.press-row:hover::after,.press-row:focus-visible::after{transform:scaleX(1)}
+.press-row:hover .pr-h i,.press-row:focus-visible .pr-h i{translate:8px 0}
+.press-row:hover .pr-go,.press-row:focus-visible .pr-go{background:#1d2016;color:#cfff1a;translate:4px -4px;box-shadow:0 0 20px rgba(207,255,26,.55)}
+.press .rv::after{content:none!important;animation:none!important}
+.press .rv>i{animation:none!important;font-style:normal;opacity:0;translate:0 12px;transition:opacity .7s var(--d),translate .7s var(--d)}
+.press .rv.on>i{opacity:1;translate:0}
+@media(max-width:700px){
+.press{padding:5.5vh 22px 4vh}
+.press-lb{margin-bottom:1.8vh}
+.press-row{grid-template-columns:1fr auto;grid-template-areas:"meta go" "head go";gap:10px 16px;padding:18px 2px}
+.pr-meta{grid-area:meta}.pr-h{grid-area:head}.pr-go{grid-area:go;align-self:center}
+.pr-h i{font-size:15px;max-width:none}
+.pr-go{width:32px;height:32px}
+}
+</style></head><body>
 <!-- INTRO LOADER start -->
 <style>#ld{position:fixed;inset:0;z-index:100;touch-action:none}#ld svg{display:block;width:100%;height:100%}
 #ld .mk{position:absolute;left:50%;top:50%;width:92px;height:52px;margin:-26px 0 0 -46px;overflow:visible}
@@ -734,7 +764,7 @@ requestAnimationFrame(f)});
 </div>
 </section>
 <div class="en">
-<section class="en-con" id="contact">
+<section class="press" id="press" aria-label="Press coverage"><span class="press-lb rv" style="--d:.02s"><i>Press</i></span><div class="press-list"><a class="press-row" href="https://gulfmagazine.co/mahmoud-atef-built-vela-by-seeing-what/" target="_blank" rel="noopener"><span class="pr-meta rv" style="--d:.06s"><i>Gulf Magazine</i></span><span class="pr-h rv" style="--d:.14s"><i>Mahmoud Atef Built VELA by Seeing What Other Designers Missed</i></span><span class="pr-go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></span></a><a class="press-row" href="https://uaestories.com/mahmoud-atef-the-entrepreneur-turning/" target="_blank" rel="noopener"><span class="pr-meta rv" style="--d:.14s"><i>UAE Stories</i></span><span class="pr-h rv" style="--d:.14s"><i>The Entrepreneur Turning Websites Into Powerful Business Assets</i></span><span class="pr-go" aria-hidden="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 17 17 7M8.5 7H17v8.5"/></svg></span></a></div></section><section class="en-con" id="contact">
 <svg class="en-wave" viewBox="0 0 1440 160" preserveAspectRatio="none" aria-hidden="true"><path/></svg>
 <div class="en-top">
 <div class="en-copy"><p class="en-tag">Contact</p>
