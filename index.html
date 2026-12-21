@@ -683,6 +683,8 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 .pj-side{height:19vh}
 .pj-side.l{top:7vh;bottom:auto}
 .pj-side.r{top:auto;bottom:3vh}
+/* bottom portrait gets the same fog as the top one, mirrored towards the middle */
+.pj-side.r{-webkit-mask:radial-gradient(125% 155% at 100% 62%,#000 68%,transparent 94%),linear-gradient(to top,#000 42%,transparent 100%);-webkit-mask-composite:source-in;mask:radial-gradient(125% 155% at 100% 62%,#000 68%,transparent 94%),linear-gradient(to top,#000 42%,transparent 100%);mask-composite:intersect}
 .pj-script{font-size:clamp(26px,7.4vw,40px);inset:-.5em auto auto .12em}
 .pj-col h2{font-size:clamp(28px,8vw,42px)}
 /* 3. hero ghost word stays inside the frame */
