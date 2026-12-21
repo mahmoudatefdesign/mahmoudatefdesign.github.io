@@ -884,16 +884,14 @@ addEventListener('resize',function(){requestAnimationFrame(fit)});
 addEventListener('orientationchange',function(){setTimeout(fit,150)});
 [].slice.call(document.querySelectorAll('.menu-btn')).forEach(function(b){b.addEventListener('click',function(){setTimeout(fit,0)})});
 })();</script>
-<style>/* Credits in the footer PAGES column: a quiet utility link, one size down from the page links */
-.en .en-pi nav a.cr{font-size:clamp(10px,.9vw,12px);letter-spacing:.18em;margin-top:12px;color:#e9e8dc;opacity:.82}
+<style>/* Credits reads exactly like Contact in the footer PAGES column: same lime, same size, same weight */
+.en .en-pi nav a.cr{color:#cfff1a}
 /* Phones: the footer keeps its original layout; only these three things change */
 @media (max-width:800px){
  /* 1. Business enquiries sits clear of the copyright line */
  .en .en-pi .en-btn{bottom:64px}
  /* 2. the marquee band clears the footer words (it still runs over the portrait) */
  .en-pi .en-mq{bottom:122px}
- /* 3. Credits reads at the size of the other PAGES links */
- .en .en-pi nav a.cr{font-size:clamp(13px,3.6vw,16px);letter-spacing:.14em;color:#e9e8dc}
 }
 @media (max-width:360px){
  .en .en-pi .en-btn{bottom:104px}
