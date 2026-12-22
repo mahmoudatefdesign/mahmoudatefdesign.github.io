@@ -663,8 +663,8 @@ body:has(#ld) .hero-pin *{animation-play-state:paused!important}
 .cs-visit:hover{background:#272b1e;color:#cfff1a;border-color:#272b1e}
 .cs-stats-lead{margin:26px 0 0;font:700 11px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#5f654d}
 .cs-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px;margin:16px 0 12px;padding-top:20px;border-top:1px solid rgba(29,32,22,.14)}
-.cs-stats-note{margin:0;font:700 10px/1.5 Archivo,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:#8b9078;max-width:52ch}
-@media(min-width:900px){.cs-stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
+.cs-stats-note{margin:2px 0 0;font:400 12.5px/1.6 Archivo,sans-serif;letter-spacing:0;text-transform:none;color:#8b9078;max-width:56ch}
+@media(min-width:900px){.cs-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .cs-stats dt{font:900 clamp(25px,2.3vw,36px)/1 Archivo,sans-serif;font-stretch:82%;letter-spacing:-.01em;color:#1d2016;margin:0 0 9px}
 .cs-stats dd{margin:0;font:700 10px/1.5 Archivo,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:#6a7057;max-width:24ch}
 .cs-loc{display:flex;flex-direction:column;gap:14px;margin:30px 0 4px;width:100%}
@@ -772,6 +772,34 @@ body:has(#ld) .hero-pin *{animation-play-state:paused!important}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"CreativeWork","name":"Awanista","headline":"Awanista — Case study · Mahmoud Atef","description":"Awanista case study: how a kitchenware idea became a brand with its own shop, a showroom and a website.","url":"https://mahmoudatefdesign.github.io/case-studies/awanista.html","image":"https://mahmoudatefdesign.github.io/assets/og/awanista.jpg","inLanguage":"en","datePublished":"2026-12-20","dateModified":"2026-12-21","keywords":"Awanista, kitchenware brand, brand identity, e-commerce, Arabic website, Cairo","about":{"@type":"Thing","name":"Awanista kitchenware brand"},"author":{"@type":"Person","name":"Mahmoud Atef","url":"https://mahmoudatefdesign.github.io/","sameAs":["https://www.linkedin.com/in/mahmoud-atef-7729493b5/","https://www.behance.net/mahmoudatef10","https://www.instagram.com/matef.22"]},"creator":{"@type":"Person","name":"Mahmoud Atef","url":"https://mahmoudatefdesign.github.io/"},"publisher":{"@type":"Person","name":"Mahmoud Atef","url":"https://mahmoudatefdesign.github.io/"},"isPartOf":{"@type":"WebSite","name":"Mahmoud Atef","url":"https://mahmoudatefdesign.github.io/"}}</script>
 <style>.en-bar-links{display:inline-flex;gap:18px}.en-bar-links a{text-decoration:none}</style>
+<style>
+/* ---------- Arabic client testimonial ---------- */
+@font-face{font-family:'Plex Arabic';font-style:normal;font-weight:400;font-display:swap;src:url(../assets/fonts/plex-arabic-400.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC}
+@font-face{font-family:'Plex Arabic';font-style:normal;font-weight:600;font-display:swap;src:url(../assets/fonts/plex-arabic-600.woff2) format('woff2');unicode-range:U+0600-06FF, U+0750-077F, U+0870-0891, U+0897-08E1, U+08E3-08FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE70-FE74, U+FE76-FEFC}
+.cs-quote{margin:clamp(26px,3.4vw,40px) 0 clamp(22px,2.8vw,32px);padding:clamp(20px,2.6vw,32px) clamp(20px,2.4vw,32px) clamp(18px,2.2vw,26px);border:1px solid rgba(29,32,22,.16);border-radius:18px;background:#faf9f1;max-width:70ch;text-align:right}
+.cs-quote__mark{display:block;font:italic 400 clamp(52px,5.4vw,72px)/.5 'Playfair Display',serif;color:#b4cc3c;margin:0 0 clamp(10px,1.4vw,16px)}
+.cs-quote__txt p{font:400 clamp(16px,1.28vw,19px)/1.9 'Plex Arabic',Archivo,sans-serif;color:#272b1e;margin:0 0 clamp(10px,1.3vw,15px);max-width:none}
+.cs-quote__txt p:last-child{margin-bottom:0}
+.cs-quote__tr{margin:clamp(18px,2.2vw,26px) 0 0;padding-top:clamp(14px,1.8vw,20px);border-top:1px solid rgba(29,32,22,.12);direction:ltr;text-align:left}
+.cs-quote__tr-label{font:700 9.5px/1.4 Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8b9078;margin:0 0 clamp(9px,1.2vw,12px)}
+.cs-quote__tr p{font:400 15px/1.68 Archivo,sans-serif;color:#5c6249;margin:0 0 11px;max-width:none}
+.cs-quote__tr p:last-child{margin-bottom:0}
+.cs-quote__by{display:flex;flex-direction:column;gap:5px;margin:clamp(16px,2vw,22px) 0 0;padding-top:13px;border-top:1px solid rgba(29,32,22,.14);text-align:right}
+.cs-quote__name{font:600 clamp(13px,1.02vw,15px)/1.7 'Plex Arabic',Archivo,sans-serif;color:#1d2016}
+.cs-quote__en{font:700 9.5px/1.5 Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#6a7057;direction:ltr;text-align:right}
+@media (max-width:520px){
+  .cs-quote{padding:18px 16px 16px;border-radius:14px;margin:22px 0 24px}
+  .cs-quote__mark{font-size:44px;margin-bottom:10px}
+  .cs-quote__txt p{font-size:16px;line-height:1.85}
+  .cs-quote__tr p{font-size:14.5px;line-height:1.65}
+  .cs-quote__name{font-size:13px}
+  .cs-quote__en{font-size:9px;letter-spacing:.14em}
+  .cs-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:20px 14px}
+  .cs-stats dt{font-size:22px}
+  .cs-stats dd{font-size:9px;letter-spacing:.12em}
+  .cs-stats-note{font-size:12px}
+}
+</style>
 </head>
 <body class="cs">
 <a class="skip-link" href="#main">Skip to content</a>
@@ -782,8 +810,8 @@ body:has(#ld) .hero-pin *{animation-play-state:paused!important}
 <p class="cs-kick">Case study · Kitchenware brand</p>
 <h1>Awanista</h1>
 <p class="cs-proof">A kitchenware brand taken from a name to a shop.</p>
-<p class="cs-proves">What it proves: I can build a business from nothing.</p>
-<p class="cs-lede">Started from nothing: the name, the identity, the product imagery, the catalogue and the store. It now runs from a physical shop and a showroom in Cairo.</p>
+<p class="cs-proves">What it proves: I can build the commercial side of a brand, not just the site.</p>
+<p class="cs-lede">The name, the identity, the product imagery, the catalogue and the online store: none of it existed. It now runs from a physical shop and a showroom in Cairo.</p>
 <dl class="cs-meta"><div><dt>Role</dt><dd>Research, naming, brand identity, product imagery, catalogue, website, paid ads</dd></div><div><dt>Scope</dt><dd>Brand, retail, web</dd></div><div><dt>Status</dt><dd>Partner in the business</dd></div></dl>
 </header>
 <div class="cs-flow">
@@ -793,37 +821,39 @@ body:has(#ld) .hero-pin *{animation-play-state:paused!important}
 <div class="cs-decs">
 
 <div class="cs-dec"><div class="cs-dec-txt"><h3>The name</h3><p>Awanista. A word that did not exist before, written in two scripts, أوانيستا and Awanista.</p>
-<p class="cs-why"><b>What we ruled out</b> Why not borrow an existing word: it arrives with its own meaning, and it can&#8217;t be owned on a sign or in a search. This one is made, and drawn in both scripts, so it sounds the same in the shop and on a phone.</p>
+<p class="cs-why"><b>What I ruled out</b> Why not borrow an existing word: it arrives with its own meaning, and it can&#8217;t be owned on a sign or in a search. This one is made, and drawn in both scripts, so it sounds the same in the shop and on a phone.</p>
 
 </div><figure class="cs-dec-fig is-small"><img src="../assets/case/awanista-name.webp" alt="The Awanista wordmark" width="447" height="189" loading="lazy" decoding="async"><figcaption>The wordmark</figcaption></figure></div>
 
 <div class="cs-dec"><div class="cs-dec-txt"><h3>The mark</h3><p>A pot drawn into the letter A, in gold, with an engraved pattern. The same mark sits on the catalogue cover and at the top of the site, where it is the size of a thumbnail.</p>
-<p class="cs-why"><b>What we ruled out</b> Why not a monogram: a plain A says nothing about what the shop sells, and a photo of a pot would only ever be one pot. The pot is drawn inside the letter, so the shape still reads at the size of a thumbnail, where the name is carried by the wordmark next to it.</p>
+<p class="cs-why"><b>What I ruled out</b> Why not a monogram: a plain A says nothing about what the shop sells, and a photo of a pot would only ever be one pot. The pot is drawn inside the letter, so the shape still reads at the size of a thumbnail, where the name is carried by the wordmark next to it.</p>
 </div><figure class="cs-dec-fig is-small"><img src="../assets/case/awanista-mark.webp" alt="The Awanista mark: a pot drawn into the letter A" width="359" height="330" loading="lazy" decoding="async"><div class="cs-mark-sizes"><img src="../assets/case/awanista-mark.webp" width="36" height="33" alt="The same mark at 36 pixels wide, the size it appears in the site header"><span>At 36px</span></div><figcaption>The mark</figcaption></figure></div>
 
 <div class="cs-dec"><div class="cs-dec-txt"><h3>The colour</h3><p>Ivory and gold, with the gold kept for the few things that should catch the eye: a heading, a button, the mark.</p>
-<p class="cs-why"><b>What we ruled out</b> Why not a brand colour: the shelf is already loud. Every set arrives in its own purple, green, copper or granite, so a strong brand colour would fight the product it is selling. Ivory is the page, gold is the emphasis, nothing more.</p>
+<p class="cs-why"><b>What I ruled out</b> Why not a brand colour: the shelf is already loud. Every set arrives in its own purple, green, copper or granite, so a strong brand colour would fight the product it is selling. Ivory is the page, gold is the emphasis, nothing more.</p>
 </div><figure class="cs-dec-fig"><img src="../assets/case/awanista-colour-use.webp" alt="Gold on ivory in use on the store: the headline, the shop button and the mark" width="1600" height="641" loading="lazy" decoding="async"><figcaption>The palette in use</figcaption></figure></div>
 
-<div class="cs-dec is-wide"><div class="cs-dec-txt"><h3>The catalogue</h3><p>A price catalogue the shop sells from. It is built so the shop can change a price and reprint without a designer: the photos and the formulas sit in the same file. Every product sits on the same dark page under the same gold rule, so a new supplier can be added without the catalogue looking patched.</p><p class="cs-why"><b>What we ruled out</b> Why not a designed brochure: it goes out of date the week a supplier changes a price, and it can&#8217;t be reprinted in the shop. This one is a working file, the photos and the price formulas together, so a new price is a new print, not a new design job.</p>
+<div class="cs-dec is-wide"><div class="cs-dec-txt"><h3>The catalogue</h3><p>A price catalogue the shop sells from. It is built so the shop can change a price and reprint without a designer: the photos and the formulas sit in the same file. Every product sits on the same dark page under the same gold rule, so a new supplier can be added without the catalogue looking patched.</p><p class="cs-why"><b>What I ruled out</b> Why not a designed brochure: it goes out of date the week a supplier changes a price, and it can&#8217;t be reprinted in the shop. This one is a working file, the photos and the price formulas together, so a new price is a new print, not a new design job.</p>
 </div><figure class="cs-dec-fig"><img src="../assets/case/awanista-catalogue.webp" alt="The Awanista catalogue: the cover, and a product page of coffee sets" width="2200" height="1466" loading="lazy" decoding="async"><figcaption>The catalogue: cover, and a product page</figcaption></figure></div>
 
 <div class="cs-dec"><div class="cs-dec-txt"><h3>The product photography</h3><p>Every set is photographed whole, on a kitchen counter, with nothing cropped out of the frame.</p>
-<p class="cs-why"><b>What we ruled out</b> Why not a cut-out on white: a pack shot hides the size of the set and the pieces inside it. The buyer is comparing on a phone, so the photo has to show what arrives in the box.</p>
+<p class="cs-why"><b>What I ruled out</b> Why not a cut-out on white: a pack shot hides the size of the set and the pieces inside it. The buyer is comparing on a phone, so the photo has to show what arrives in the box.</p>
 </div><figure class="cs-dec-fig"><img src="../assets/case/awanista-photo.webp" alt="Product photography: a coffee set and a cookware set, each photographed whole on a kitchen counter" width="1640" height="800" loading="lazy" decoding="async"><figcaption>Product photography</figcaption></figure></div>
 
 <div class="cs-dec is-wide"><div class="cs-dec-txt"><h3>The website</h3><p>Arabic first and right to left, built as a shop rather than a portfolio: a store with filters, product pages, a cart, and an order that ends in WhatsApp or Messenger, where the buyer already is. The middle of the page holds a 3D kitchen scene that turns with a finger.</p>
-<p class="cs-why"><b>What we ruled out</b> Why not a card checkout: the sale happens in a chat. The buyer asks a question, gets an answer and agrees a delivery in the same thread, and the shop already runs on WhatsApp and Messenger. The site puts the set in front of them and hands them to a person.</p>
+<p class="cs-why"><b>What I ruled out</b> Why not a card checkout: the sale happens in a chat. The buyer asks a question, gets an answer and agrees a delivery in the same thread, and the shop already runs on WhatsApp and Messenger. The site puts the set in front of them and hands them to a person.</p>
 </div><figure class="cs-dec-fig"><img src="../assets/case/awanista-store.webp" alt="The Awanista store page: category filters, sort controls, a cart in the header, and a grid of product cards" width="1600" height="996" loading="lazy" decoding="async"><figcaption>The store page: filters, sort, and the cart</figcaption></figure></div>
-<div class="cs-dec is-wide"><div class="cs-dec-txt"><h3>A light mode and a night mode</h3><p>The store opens in daylight: ivory, gold, and the products on a white shelf. One button in the header turns the same page dark, for the buyer who opens the site at night with the phone close to their face. The gold stays the only bright thing on it, and the layout does not move.</p><p class="cs-why"><b>What we ruled out</b> Why not a single theme: it would have been cheaper to build, but a page this bright at midnight is hard to read, and the buyer closes it. The dark set is the same page in a second set of colours, so nothing has to be relearned and the shop still looks like the same shop in both.</p></div><div class="cs-dec-fig is-pair"><figure><img src="../assets/case/awanista-light.webp" alt="The Awanista home page in the light theme" width="1800" height="1250" loading="lazy" decoding="async"><figcaption>The store in daylight</figcaption></figure><figure><img src="../assets/case/awanista-dark.webp" alt="The same page in the dark theme" width="1800" height="1250" loading="lazy" decoding="async"><figcaption>The same page at night</figcaption></figure></div></div>
+<div class="cs-dec is-wide"><div class="cs-dec-txt"><h3>A light mode and a night mode</h3><p>The store opens in daylight: ivory, gold, and the products on a white shelf. One button in the header turns the same page dark, for the buyer who opens the site at night with the phone close to their face. The gold stays the only bright thing on it, and the layout does not move.</p><p class="cs-why"><b>What I ruled out</b> Why not a single theme: it would have been cheaper to build, but a page this bright at midnight is hard to read, and the buyer closes it. The dark set is the same page in a second set of colours, so nothing has to be relearned and the shop still looks like the same shop in both.</p></div><div class="cs-dec-fig is-pair"><figure><img src="../assets/case/awanista-light.webp" alt="The Awanista home page in the light theme" width="1800" height="1250" loading="lazy" decoding="async"><figcaption>The store in daylight</figcaption></figure><figure><img src="../assets/case/awanista-dark.webp" alt="The same page in the dark theme" width="1800" height="1250" loading="lazy" decoding="async"><figcaption>The same page at night</figcaption></figure></div></div>
 
 </div></section>
 
 <section class="cs-sec cs-sec--detail"><h2><span class="n">03</span>The detail</h2><div class="cs-body"><p>One sentence sits in the middle of the store, set in El Messiri at its heaviest weight, with two words in gold: <strong>تدوم</strong> and <strong>جودة</strong>. Arabic at this size shows every mistake, the joins, the dots, the space between words. Behind it the name in Arabic is drawn at the size of the page.</p></div><figure class="cs-figure"><img src="../assets/case/awanista-statement-marked.webp" alt="The Awanista statement section, with the gold word for lasts marked in it" width="1800" height="898" loading="lazy" decoding="async"><figcaption>The gold word, marked in the statement</figcaption></figure></section>
 
-<section class="cs-sec"><h2><span class="n">04</span>Where it ended up</h2><div class="cs-body"><p><strong>Awanista opened a shop and a showroom.</strong> The founder brought me in as a partner.</p><p>I now run the marketing, the accounts, the website, the paid ads and the sales: the commercial side of a brand that started as an idea nobody had built.</p><p>The catalogue sells other brands beside its own, and the store ships across Egypt.</p><p class="cs-stats-lead">Since launch in September 2026</p>
-<dl class="cs-stats"><div><dt>1,000+</dt><dd>Customer enquiries</dd></div><div><dt>100+</dt><dd>Products sold</dd></div><div><dt>Wholesale</dt><dd>Buyers since the shop and showroom opened</dd></div><div><dt>5+</dt><dd>Brides bought their sets</dd></div></dl>
-<p class="cs-stats-note">Counted from the Meta Ads dashboard and the Messenger inbox.</p>
+<section class="cs-sec"><h2><span class="n">04</span>Where it ended up</h2><div class="cs-body"><p><strong>Awanista opened a shop and a showroom.</strong> The founder brought me in as a partner.</p><p>I now run the marketing, the accounts, the website, the paid ads and the sales: the commercial side of a brand that started as an idea nobody had built.</p><p>The catalogue sells other brands beside its own, and the store ships across Egypt.</p>
+<figure class="cs-quote" dir="rtl" lang="ar"><span class="cs-quote__mark" aria-hidden="true">&#8221;</span><blockquote class="cs-quote__txt"><p>كنت بقالي فترة بفكر أبدأ مشروع في مجال أدوات المطبخ، وكنت ناوي أفتح محل وأبدأ أبيع وخلاص، من غير ما أكون فاهم السوق أو المنافسين أو التسعير، ومكنتش عارف أبدأ منين أصلًا.</p><p>لحد ما قابلت محمود، ساعدني أدرس السوق وأفهم المنافسين، ونبني هوية للبراند، ونحط استراتيجية للتسويق والتسعير، وكمان صمم وطور الموقع الإلكتروني والكتالوج الرقمي لأوانيستا.</p><p>بصراحة، خلاني أشوف المشروع بشكل مختلف، ونقله من مجرد فكرة لمشروع ليه هوية وخطة واضحة.</p></blockquote><div class="cs-quote__tr" dir="ltr" lang="en"><p class="cs-quote__tr-label">Translated from Arabic</p><p>I&#8217;d been thinking for a while about starting a project in kitchenware. I was going to open a shop and just start selling, without understanding the market, the competitors or the pricing, and I didn&#8217;t know where to begin.</p><p>Then I met Mahmoud. He helped me study the market and understand the competitors, build a brand identity, and set a marketing and pricing strategy, and he also designed and built the website and the digital catalogue for Awanista.</p><p>Honestly, he made me see the project differently, and moved it from just an idea to a project with an identity and a clear plan.</p></div><figcaption class="cs-quote__by"><span class="cs-quote__name">مؤسس أوانيستا</span><span class="cs-quote__en">FOUNDER, AWANISTA</span></figcaption></figure>
+<p class="cs-stats-lead">Since launch in September 2026</p>
+<dl class="cs-stats"><div><dt>1,000+</dt><dd>Customer enquiries</dd></div><div><dt>100+</dt><dd>Products sold</dd></div><div><dt>5+</dt><dd>Brides bought their sets</dd></div></dl>
+<p class="cs-stats-note">Counted from the shop and the Messenger inbox.</p>
 <p>The design came before all of it.</p><div class="cs-loc"><p dir="rtl" lang="ar"><a href="https://maps.app.goo.gl/zH5yyjMW9rrKS1d47" target="_blank" rel="noopener">المحل: العتبة — درب سعادة<em>Directions ↗</em></a></p><p dir="rtl" lang="ar"><a href="https://maps.app.goo.gl/aEhHg3WSc8Ty3JyT6" target="_blank" rel="noopener">المعرض: شارع المنتزه — مصر الجديدة<em>Directions ↗</em></a></p></div><div class="cs-acts"><a class="cs-visit" href="https://awanista-kitchen.github.io/" target="_blank" rel="noopener">Visit the store <span aria-hidden="true">↗</span></a></div></div><figure class="cs-figure cs-figure--pair"><img src="../assets/case/awanista-shop.webp" alt="Shelves inside the Awanista shop, stocked with boxed cookware and kitchen sets" width="960" height="720" loading="lazy" decoding="async"><img src="../assets/case/awanista-shop-table.webp" alt="Cookware stacked on a table on the shop floor at Awanista" width="1032" height="774" loading="lazy" decoding="async"><figcaption>The shop in Attaba</figcaption></figure><a class="cs-cta" href="../index.html#contact">Start a project</a></section>
 
 </div>
