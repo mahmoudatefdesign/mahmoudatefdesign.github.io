@@ -7,7 +7,7 @@
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="assets/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
-<link rel="preload" as="image" href="assets/hero-portrait.webp">
+<link rel="preload" as="image" href="assets/hero-portrait.webp"><link rel="preload" as="font" type="font/woff2" href="assets/fonts/archivo-latin.woff2" crossorigin>
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Mahmoud Atef">
 <meta property="og:url" content="https://mahmoudatefdesign.github.io/">
@@ -209,12 +209,12 @@ body{font-family:'Archivo',sans-serif;color:var(--ivory);overflow-x:hidden}
 .open .menu-btn{color:#cfff1a}.open .menu-btn span,.open .menu-btn span:last-child{width:24px}
 .menu-overlay{background:#131311}
 .menu-inner{align-items:flex-start;padding:100px 8vw;gap:0}
-.menu-kicker{letter-spacing:.35em;font-weight:800;opacity:.55;margin-bottom:28px}
+.menu-kicker{letter-spacing:.35em;font-weight:800;opacity:.65;margin-bottom:28px}
 .menu-link{align-items:center;gap:32px;font:clamp(56px,12.4vh,112px)/1 'Mr Dafoe',cursive;color:#f0f0ea}
-.ml-idx{font:800 11px Archivo,sans-serif;letter-spacing:.2em;opacity:.5;margin-top:3vh}
+.ml-idx{font:800 11px Archivo,sans-serif;letter-spacing:.2em;opacity:.65;margin-top:3vh}
 .menu-link:hover,.menu-link:focus-visible{letter-spacing:0;text-shadow:0 0 18px rgba(207,255,26,.5)}
 .menu-link:hover .ml-txt{translate:14px 0}.ml-txt{transition:translate .3s}
-.menu-foot{inset-inline:8vw;letter-spacing:.3em;font-weight:800;opacity:.45}
+.menu-foot{inset-inline:8vw;letter-spacing:.3em;font-weight:800;opacity:.65}
 /* phone menu: rows sized from the longest word, nothing leaves the frame */
 @media(max-width:700px){
 .menu-inner{padding:calc(80px + env(safe-area-inset-top)) max(20px,7vw) 112px;justify-content:center}
@@ -706,7 +706,7 @@ html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
 }
 </style>
 <style>.en-bar-links{display:inline-flex;gap:18px}.en-bar-links a{text-decoration:none}</style>
-</head><body>
+<style>:focus-visible{outline:2px solid #cfff1a;outline-offset:3px}</style></head><body>
 <a class="skip-link" href="#statement">Skip to content</a>
 <!-- INTRO LOADER start -->
 <style>#ld{position:fixed;inset:0;z-index:100;touch-action:none}#ld svg{display:block;width:100%;height:100%}
@@ -737,17 +737,17 @@ cx.save();cx.globalCompositeOperation='destination-out';cx.globalAlpha=a;cx.tran
 const done=()=>{try{history.scrollRestoration='auto'}catch(e){}L.remove();if(hero)hero.style.transform=hero.style.transformOrigin=hero.style.willChange='';removeEventListener('wheel',block,o);removeEventListener('touchmove',block,o);removeEventListener('keydown',keys,o)};
 requestAnimationFrame(function f(now){t0??=now;const t=(now-t0)/1000;
 /* monogram: draws, wipes through, draws again, then holds */
-P.forEach((p,i)=>{const d=i*.10,k=c((t-d)/1.73),o=100-301*io(k);
+P.forEach((p,i)=>{const d=i*.05,k=c((t-d)/.85),o=100-301*io(k);
 p.style.strokeDashoffset=o;p.style.opacity=k<=0?0:1});
-if(!open&&t>2.36&&(loaded||t>4.2))open=t;
-if(open){const u=t-open,out=1-io(c(u/.73));mk.style.opacity=tx.style.opacity=out;
- if(still){L.style.opacity=1-io(c(u/.60));if(u>.60)return done()}
- else{const k=c((u-.20)/.96),e=io(k),W=innerWidth,H=innerHeight,s0=.16,s1=Math.hypot(W,H)/2/12.5*1.4,s=s0*Math.pow(s1/s0,e);
+if(!open&&t>1.12&&(loaded||t>2.2))open=t;
+if(open){const u=t-open,out=1-io(c(u/.48));mk.style.opacity=tx.style.opacity=out;
+ if(still){L.style.opacity=1-io(c(u/.40));if(u>.40)return done()}
+ else{const k=c((u-.10)/.60),e=io(k),W=innerWidth,H=innerHeight,s0=.16,s1=Math.hypot(W,H)/2/12.5*1.4,s=s0*Math.pow(s1/s0,e);
   if(lite)hole(s,50+7*c(e*1.6),c(k/.12));else{win.setAttribute('opacity',c(k/.12));
   win.setAttribute('transform',`translate(${W/2} ${H/2}) scale(${s}) skewX(-12) translate(-50 ${-(50+7*c(e*1.6))})`)}
   hero??=document.querySelector('.hero-pin');if(hero&&lite)hero.style.willChange='transform';
-  if(hero){hero.style.transformOrigin='50% 45%';hero.style.transform=`scale(${1+.16*(1-io(c((u-.20)/1.26)))})`}
-  if(u>1.49)return done()}}
+  if(hero){hero.style.transformOrigin='50% 45%';hero.style.transform=`scale(${1+.16*(1-io(c((u-.12)/.80)))})`}
+  if(u>.92)return done()}}
 requestAnimationFrame(f)});
 })();
 </script>
