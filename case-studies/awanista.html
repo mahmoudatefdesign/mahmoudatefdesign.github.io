@@ -663,7 +663,7 @@ body:has(#ld) .hero-pin *{animation-play-state:paused!important}
 .cs-visit:hover{background:#272b1e;color:#cfff1a;border-color:#272b1e}
 .cs-stats-lead{margin:26px 0 0;font:700 11px/1 Archivo,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#5f654d}
 .cs-stats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:22px 24px;margin:16px 0 12px;padding-top:20px;border-top:1px solid rgba(29,32,22,.14)}
-.cs-stats-note{margin:2px 0 0;font:400 12.5px/1.6 Archivo,sans-serif;letter-spacing:0;text-transform:none;color:#8b9078;max-width:56ch}
+.cs-body p.cs-stats-note{margin:2px 0 0;font:400 12.5px/1.6 Archivo,sans-serif;letter-spacing:0;text-transform:none;color:#8b9078;max-width:56ch}
 @media(min-width:900px){.cs-stats{grid-template-columns:repeat(3,minmax(0,1fr))}}
 .cs-stats dt{font:900 clamp(25px,2.3vw,36px)/1 Archivo,sans-serif;font-stretch:82%;letter-spacing:-.01em;color:#1d2016;margin:0 0 9px}
 .cs-stats dd{margin:0;font:700 10px/1.5 Archivo,sans-serif;letter-spacing:.17em;text-transform:uppercase;color:#6a7057;max-width:24ch}
@@ -781,7 +781,7 @@ body:has(#ld) .hero-pin *{animation-play-state:paused!important}
 .cs-quote__txt p{font:400 clamp(16px,1.28vw,19px)/1.9 'Plex Arabic',Archivo,sans-serif;color:#272b1e;margin:0 0 clamp(10px,1.3vw,15px);max-width:none}
 .cs-quote__txt p:last-child{margin-bottom:0}
 .cs-quote__tr{margin:clamp(18px,2.2vw,26px) 0 0;padding-top:clamp(14px,1.8vw,20px);border-top:1px solid rgba(29,32,22,.12);direction:ltr;text-align:left}
-.cs-quote__tr-label{font:700 9.5px/1.4 Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8b9078;margin:0 0 clamp(9px,1.2vw,12px)}
+.cs-quote__tr p.cs-quote__tr-label{font:700 9.5px/1.4 Archivo,sans-serif;letter-spacing:.18em;text-transform:uppercase;color:#8b9078;margin:0 0 clamp(9px,1.2vw,12px)}
 .cs-quote__tr p{font:400 15px/1.68 Archivo,sans-serif;color:#5c6249;margin:0 0 11px;max-width:none}
 .cs-quote__tr p:last-child{margin-bottom:0}
 .cs-quote__by{display:flex;flex-direction:column;gap:5px;margin:clamp(16px,2vw,22px) 0 0;padding-top:13px;border-top:1px solid rgba(29,32,22,.14);text-align:right}
@@ -792,12 +792,13 @@ body:has(#ld) .hero-pin *{animation-play-state:paused!important}
   .cs-quote__mark{font-size:44px;margin-bottom:10px}
   .cs-quote__txt p{font-size:16px;line-height:1.85}
   .cs-quote__tr p{font-size:14.5px;line-height:1.65}
+  .cs-quote__tr p.cs-quote__tr-label{font-size:9px}
   .cs-quote__name{font-size:13px}
   .cs-quote__en{font-size:9px;letter-spacing:.14em}
   .cs-stats{grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:20px 14px}
   .cs-stats dt{font-size:22px}
   .cs-stats dd{font-size:9px;letter-spacing:.12em}
-  .cs-stats-note{font-size:12px}
+  .cs-body p.cs-stats-note{font-size:12px}
 }
 </style>
 </head>
