@@ -1083,12 +1083,12 @@ html[dir=rtl] .sp-fail__btn{font-family:'Plex Arabic',Archivo,sans-serif;letter-
       <div class="r"><span class="t" data-en="03 Budget &amp; timing" data-ar="03 الميزانية والوقت">03 Budget &amp; timing</span></div>
     </div>
 
-    <form class="sp-panes" id="brief" action="https://formsubmit.co/ajax/matef99vela@gmail.com" method="POST" novalidate>
-      <input type="hidden" name="_subject" value="New project brief from mahmoudatefdesign.github.io">
-      <input type="hidden" name="_template" value="table">
-      <input type="hidden" name="_captcha" value="false">
-      <input type="hidden" name="_replyto" id="fReply" value="">
-      <input type="text" name="_honey" id="fHoney" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:0;top:0;width:1px;height:1px;padding:0;border:0;opacity:0;overflow:hidden;clip-path:inset(50%)">
+    <form class="sp-panes" id="brief" action="https://api.web3forms.com/submit" method="POST" novalidate>
+      <input type="hidden" name="access_key" value="8866e127-b467-4a6c-8495-cfad03cfc649">
+      <input type="hidden" name="subject" value="New project brief from mahmoudatefdesign.github.io">
+      <input type="hidden" name="from_name" value="Portfolio project brief">
+      <input type="hidden" name="replyto" id="fReply" value="">
+      <input type="checkbox" name="botcheck" id="fBotcheck" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:0;top:0;width:1px;height:1px;padding:0;border:0;opacity:0;overflow:hidden;clip-path:inset(50%)">
       <input type="hidden" name="Budget" id="fBudget" value="">
       <input type="hidden" name="Currency" id="fCur" value="USD">
       <input type="hidden" name="Language" id="fLang" value="en">
@@ -1225,7 +1225,7 @@ html[dir=rtl] .sp-fail__btn{font-family:'Plex Arabic',Archivo,sans-serif;letter-
           </div>
         </div>
         <p class="sp-note" id="curNote"></p>
-        <p class="sp-note sp-note--once" data-en="Note: the first brief sent from this page triggers a one-time confirmation email from the form service (FormSubmit). Confirm it once and every brief after that arrives normally." data-ar="ملاحظة: أول طلب يُرسل من هذه الصفحة يستلزم رسالة تأكيد واحدة من خدمة النموذج (FormSubmit). أكّدها مرة واحدة، وبعدها تصل كل الطلبات بشكل طبيعي.">Note: the first brief sent from this page triggers a one-time confirmation email from the form service (FormSubmit). Confirm it once and every brief after that arrives normally.</p>
+        <p class="sp-note sp-note--once" data-en="Your details are only used to reply to you." data-ar="بياناتك تُستخدم للرد عليك فقط.">Your details are only used to reply to you.</p>
         <div class="sp-fail" id="fail"></div>
       </section>
     </form>
@@ -1562,7 +1562,7 @@ addEventListener('orientationchange',function(){setTimeout(fit,150)});
     e.preventDefault();
     if(!checkStep(1)){ go(1); return; }
     if(!checkStep(2)){ go(2); return; }
-    if($('#fHoney').value){ return; }
+    if($('#fBotcheck').checked){ return; }
     var email=$('#f-email').value.trim();
     $('#fReply').value=email;
     $('#fLang').value=S.lang;
