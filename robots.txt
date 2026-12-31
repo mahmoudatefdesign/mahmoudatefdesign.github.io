@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://mahmoudatefdesign.github.io/sitemap.xml
+# no-op rebuild trigger, 2026-12-31
